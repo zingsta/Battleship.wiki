@@ -1,0 +1,3 @@
+On their turn, the player selects a cell on their opponent’s grid. That grid cell should change to one of two colours; Grey for an empty cell, and Red for a filled cell. These colours should denote whether the player’s cell selection had a hidden ship within it.
+
+If the player reveals a cell with an opponent's ship within, that player can reveal another cell, and this will loop indefinitely until either all ships are revealed or the player reveals and empty cell, at which point the other player is given a turn.
