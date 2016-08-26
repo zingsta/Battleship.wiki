@@ -16,4 +16,5 @@
 ## **End game**
 ![](https://camo.githubusercontent.com/8aad57bc9f15911d8cd9ce073783e6cbbaa2f0e8/687474703a2f2f7777772e686f77746f6765656b2e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031302f30382f626174746c65736869707367656e6572616c717561727465727331322e706e67)
 
-Sounds of the game:
+## **Sounds of the game:**
+[in-game sound](http://static1.grsites.com/archive/sounds/battle/battle013.wav)
