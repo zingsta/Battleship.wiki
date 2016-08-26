@@ -9,3 +9,6 @@
 
 ##Functional issues that need to be tweaked
 1. AI needs tweaking  
+
+##List of extention ideas
+1. 
