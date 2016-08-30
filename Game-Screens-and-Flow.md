@@ -18,6 +18,9 @@
 
 ## **Sounds of the game:**
 [shooting sound](http://static1.grsites.com/archive/sounds/battle/battle013.wav)
+
 [Explosion](http://static1.grsites.com/archive/sounds/battle/battle003.wav)
+
 [Battle sound](http://static1.grsites.com/archive/sounds/battle/battle019.wav)
+
 [Ending game](http://static1.grsites.com/archive/sounds/battle/battle022.wav)
