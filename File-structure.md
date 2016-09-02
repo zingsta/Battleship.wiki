@@ -1,4 +1,4 @@
-4 folders:
+# **4 folders:**
 
 Bin: contains a “debug” folder following with others extension files as well as a “Resources” folder (this folder might be a duplicated folder).
 
@@ -8,7 +8,7 @@ Resources: contains resources that will be used to run the game including animat
 
 Src: contains all the coding files, written in VB .NET
 
-4 text documents:
+# **4 text documents:**
 
 Contributors: names of game builders
 
@@ -18,7 +18,7 @@ Out: Microsoft copyright
 
 README: introduce the program and the requirements to improve it
 
-3 shell script files:
+# **3 shell script files:**
 
 Build: used to build the program 
 
