@@ -5,3 +5,4 @@
 * [Gameplay](https://github.com/zingsta/Battleship/wiki/Gameplay)
 * [Assets](https://github.com/zingsta/Battleship/wiki/Assets)
 * [Current Issues](https://github.com/zingsta/Battleship/wiki/Current-Issues)
+* [Code Conversion Tools](https://github.com/zingsta/Battleship/wiki/Code-Conversion-Tools)
