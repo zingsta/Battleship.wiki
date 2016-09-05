@@ -7,3 +7,4 @@
 * [Current Issues](https://github.com/zingsta/Battleship/wiki/Current-Issues)
 * [Code Conversion Tools](https://github.com/zingsta/Battleship/wiki/Code-Conversion-Tools)
 * [File Structure](https://github.com/zingsta/Battleship/wiki/File-structure)
+* [Coding Standards](https://github.com/zingsta/Battleship/wiki/Coding-Standards)
