@@ -1,14 +1,15 @@
-##Current Bugs Found
-###Ship Placement
+#Current Bugs
+##Ship Placement
 * Clicking on a spot on the grid where you want to place the ship after selecting a ship
-  * The ship doesn’t get placed exactly where you clicked, it gets placed on a random spot on the column you click
+  * The ship gets placed approximately 4 blocks below the mouseclick position
 * Clicking the right arrow or the up arrow for the first time while a certain ship is selected
   * Rotates the ship (horizontal <-> vertical)
   * Clicking an arrow button for the second time moves the ship around randomly
 
-###Visual / Audio
+##Visual / Audio
 * Music
   * No background music while playing the game (Mac)
+  * At run, console shows game cannot find the siren.wav file. Either consider adding a file for that, or change the file it looks for in code
 * Graphics
   * No proper loading screen (Mac)
   * At the end of the game, "WINNER" / "YOU LOSE" text is not in centre of the screen (cut off at the bottom)
