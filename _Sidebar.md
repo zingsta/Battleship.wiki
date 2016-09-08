@@ -5,7 +5,7 @@
   * [User Interface](https://github.com/zingsta/Battleship/wiki/User-Interface)
   * [Gameplay](https://github.com/zingsta/Battleship/wiki/Gameplay)
   * [Assets](https://github.com/zingsta/Battleship/wiki/Assets)
-* Coding and Bug Fix
+* Code Conversion and Bug Fix
   * [Current Issues](https://github.com/zingsta/Battleship/wiki/Current-Issues)
   * [Code Conversion Tools](https://github.com/zingsta/Battleship/wiki/Code-Conversion-Tools)
   * [File Structure](https://github.com/zingsta/Battleship/wiki/File-structure)
