@@ -1,9 +1,10 @@
 * [Home](https://github.com/zingsta/Battleship/wiki)
-* [Overview of the Gameplay](https://github.com/zingsta/Battleship/wiki/Overview-of-the-Gameplay)
-* [Game Screens and Flow](https://github.com/zingsta/Battleship/wiki/Game-Screens-and-Flow)
-* [User Interface](https://github.com/zingsta/Battleship/wiki/User-Interface)
-* [Gameplay](https://github.com/zingsta/Battleship/wiki/Gameplay)
-* [Assets](https://github.com/zingsta/Battleship/wiki/Assets)
+* Game Design
+  * [Overview of the Gameplay](https://github.com/zingsta/Battleship/wiki/Overview-of-the-Gameplay)
+  * [Game Screens and Flow](https://github.com/zingsta/Battleship/wiki/Game-Screens-and-Flow)
+  * [User Interface](https://github.com/zingsta/Battleship/wiki/User-Interface)
+  * [Gameplay](https://github.com/zingsta/Battleship/wiki/Gameplay)
+  * [Assets](https://github.com/zingsta/Battleship/wiki/Assets)
 * Coding and Bug Fix
   * [Current Issues](https://github.com/zingsta/Battleship/wiki/Current-Issues)
   * [Code Conversion Tools](https://github.com/zingsta/Battleship/wiki/Code-Conversion-Tools)
