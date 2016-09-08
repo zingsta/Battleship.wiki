@@ -8,3 +8,4 @@
 * [Code Conversion Tools](https://github.com/zingsta/Battleship/wiki/Code-Conversion-Tools)
 * [File Structure](https://github.com/zingsta/Battleship/wiki/File-structure)
 * [Coding Standards](https://github.com/zingsta/Battleship/wiki/Coding-Standards)
+* [Commenting on the Code](https://github.com/zingsta/Battleship/wiki/Commenting-on-the-Code)
