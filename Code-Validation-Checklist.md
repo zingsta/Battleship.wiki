@@ -15,7 +15,8 @@
 * Announcements
 * Shots / Hits / Splashes count
 
-## Difficulty Setting
+## Difficulty Setup
+* Easy / Medium / Hard 
 
-## Leaderboard
+## Scores
 
