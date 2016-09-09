@@ -12,7 +12,7 @@
 
 ## Gameplay
 * Shots Display
-* Announcements
+* Announcements Display
 * Shots / Hits / Splashes count
 
 ## Difficulty Setup
