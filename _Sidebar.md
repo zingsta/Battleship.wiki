@@ -13,3 +13,4 @@
 * Issues and Ideas
  * [Current Issues](https://github.com/zingsta/Battleship/wiki/Current-Issues)
  * [Extension Ideas](https://github.com/zingsta/Battleship/wiki/Extension-Ideas)
+ * [Code Validation](https://github.com/zingsta/Battleship/wiki/Code-Validation-Checklist)
