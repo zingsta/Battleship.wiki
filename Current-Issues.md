@@ -24,5 +24,8 @@
 ##Functional issues that need to be tweaked
 1. AI needs tweaking
 
+##Misc
+* On winning, you can't enter your name to the score board (MAC)
+
 
 
