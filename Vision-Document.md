@@ -16,9 +16,23 @@ The main interface of the game will have black background; the spaceship will be
 
 The initial requirements are to create a functioning game that is akin to the wants and needs of the users. This does not mean creating a game that loads fast, as this is a non-functional requirement. It was also not touched on the engine or products used to create this game, so the game's choice of engine will not be be necessary. However, the stakeholder does want the game the be like the classic game of 'Space Invaders', with a twist on the original style of the game. This means there must be an implementation of the required game mode, Unlimited Mode, a constant game in which enemies slowly descend from the top of the screen until the player is overcome. Furthermore, the in-game assets such as the enemies and barricades that your ship can hide behind must resemble some similarity to the original game, but with a modern, updated look. Finally, for competitive play, there needs to be access to high scores, as well as easy to understand rules and non violent gameplay, so that all ages can enjoy this game.  
 
-###5. Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.
+###5. Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project. 
 
-###6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
+The estimated cost of the project is broken down into 2 parts; the hiring of employees and the running cost of software and hardware. Given an approximation of 1 year development time, and assuming constant employment of all 3 current employees, the hiring cost is between $90,000 and $150,000. The running cost would be anything between $1000 and $1500 for software purchase, $1600 to $2400 for electricity and $480 to $600 for water. Office space is not factored into the cost for the first year as we can work remotely. This can be added in a renewed estimation in 1 year time.
+
+Overall, this comes to a total range between **$93,080** and **$154,500**.
+
+###6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart. 
+
+- Idea prototype within 1 month
+- Alpha version within 4 months
+    - Idea revision within 5 months
+- Beta version within 7 months
+    - Playtest #1 within 8 months
+    - Any bug fixing discovered within 9 months
+    - Playtest #2 within 10 months
+- Version 1.0 within 11 months
+- First batch of bug fixes within 12 months
 
 ###7. Risks
 **Critical Project Risks**
