@@ -27,7 +27,7 @@ The initial requirements are to create a functioning game that is akin to the wa
     - quality assurance
     - testing
 - Schedule and Budget
-    - Risks associated with keeping to preset schedule and budget, including failure to develop work breakdown structure; failure to adequately monitor progress on tasks; and blow-outs caused by unexpected problems, beyond the pre-set contingencies
+    - failure to keep the original schedule and budget due to poor productivity
 - Inadequate Specification
 - Fun Factor
     - There a risk that the user might find the game not as they expected
