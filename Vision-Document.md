@@ -37,7 +37,8 @@ The initial requirements are to create a functioning game that is akin to the wa
 - It is assumed that the user is fully aware of the rules of the game
 - It is assumed that any combination of the plays can result a clear end state (Win or Lose)
 
-###9. Software development process: An indication of the process being followed (if applicable).
+###9. Software development process
+- Currently the state of the project indicates the Requirement Analysis specifying the functional capabilities needed in the game. Implementation, Integration and Development will soon be deployed.
 
 ###10. Other project details (where applicable): 
   1. team makeup (resourcing plan): 
