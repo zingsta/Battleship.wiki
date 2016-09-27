@@ -18,11 +18,9 @@ The initial requirements are to create a functioning game that is akin to the wa
 
 ###5. Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project. 
 
-The estimated cost of the project is broken down into 2 parts; the hiring of employees and the running cost of software and hardware. Given an approximation of 1 year development time, and assuming constant employment of all 3 current employees, the hiring cost is between $90,000 and $150,000. The running cost would be anything between $1000 and $1500 for software purchase, $1600 to $2400 for electricity and $480 to $600 for water. Office space is not factored into the cost for the first year as we can work remotely. This can be added in a renewed estimation in 1 year time.
+The estimated cost of the project is broken down into 2 parts; the hiring of employees and the running cost of software and hardware. Given an approximation of 7 weeks initial development time, and assuming constant employment of all 3 current employees, the hiring cost is between $4900 and $7350 per person, to a total between $14,700 and $22,050. The running costs would be anything between $1000 and $1500 for software purchase, $215 to $325 for electricity and $65 to $80 for water. Office space is not factored into the cost for the first year as we can work remotely. This can be added in a renewed estimation at the end of the initial development time, gauging market interest in the idea before further investment.
 
-Overall, this comes to a total range between **$93,080** and **$154,500**.
-
-Feedback: the cost should be include the duration (7 weeks) and how much you pay for each in the team
+Overall, this comes to a total range between **$15,980** and **$23,955**, or **$5326** and **$7,985** per person.
 
 ###6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart. 
 
