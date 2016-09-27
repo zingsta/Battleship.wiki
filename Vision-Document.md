@@ -1,34 +1,45 @@
-Project Vision:
-
-**1. Executive Summary**
+### 1. Executive Summary
 
 This document was compiled in response to a request from the project owner seeking a development into a real game. The project team has a meeting with the client to gathering their requirements for the new game. Once all the requirements have been determined, the project team will map out a plan following with the cost and funding for the whole project. Moreover, other project details such as resourcing and communication plan, budget constrains, escalation procedures and governance strategy will also be included. Last but not least, a list of potential risks will also be identified in order to prevent or get it of them out of the game.  
 
-**2. Problem: The business problem that is being addressed and the value to your organization of doing so.** 
+###2. Problem: The business problem that is being addressed and the value to your organization of doing so. 
 
 After the meeting between the project team with the client, the problem has been addressed. The client struggling to keep their child at one place while they can do other stuff. Their kids are too active, which can be hurt by doing something wrong or disturb their parent (the client). The project team figured out how to get rid of this problem. By developing a simple game, the project team believes that it can fully solve the problem of the client. 
  
-**3. Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.** 
+###3. Initial architecture: High-level technical architecture being followed, and, if appropriate, any alternatives considered and why they weren’t chosen.
 
 A simple game similar to Space Invaders game on PC or laptop. The game will have infinite mode, which player can kill the bosses and continue to higher speed/difficult in the same round. Player will control a spaceship moving left and right at the bottom of the screen by pressing the Left arrow or Right arrow on the keyboard. There are aliens on the top of the screen and player clicks the left mouse, allows the spaceship to shoot the aliens. For each alien killed, 1 point will be added to the total score on the top left corner. The killed aliens have the chance to drop items which can upgrade the power of the spaceship. These items will drop down horizontal and player can get these items by simply control the spaceship to get to them. After 3 mini-rounds of shooting the aliens, player will face off against the boss in the fourth round. If success, player can continue to get higher score. If fail, player can be respawned wherever they are at for up to 3 times. Each time will cost one heart, which will be displayed on the top left corner, below the score. After 3 attempts and still not success, the game is over and player have to play it again. A screen will display “Game Over” announcement following with the scoreboard and the “Try again” button. 
 
 The main interface of the game will have black background; the spaceship will be white and different colors for the aliens to make the game more colorful. The size of the spaceship and the aliens will be similar, but the boss will be bigger. The score will be white color and the lives of the spaceship will be displayed as red heart symbol multiply whatever the lives left, for example: ♥ x 3. 
 
-**4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram.** 
+###4. Scope/initial requirements: A summary of the scope, potentially including a list of the major stakeholder goals to be addressed. A scope overview diagram is often useful, such as a use case diagram or a business process diagram. 
 
 The initial requirements are to create a functioning game that is akin to the wants and needs of the users. This does not mean creating a game that loads fast, as this is a non-functional requirement. It was also not touched on the engine or products used to create this game, so the game's choice of engine will not be be necessary. However, the stakeholder does want the game the be like the classic game of 'Space Invaders', with a twist on the original style of the game. This means there must be an implementation of the required game mode, Unlimited Mode, a constant game in which enemies slowly descend from the top of the screen until the player is overcome. Furthermore, the in-game assets such as the enemies and barricades that your ship can hide behind must resemble some similarity to the original game, but with a modern, updated look. Finally, for competitive play, there needs to be access to high scores, as well as easy to understand rules and non violent gameplay, so that all ages can enjoy this game.  
 
-**5. Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.** 
+###5. Cost estimation & Funding strategy:The estimated cost of the project, presented as a range, and an indication of the funding approach for the project.
 
-**6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.**
+###6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 
-**7. Risks: A list of the critical project risks, mitigation strategies, and contingency plans.**
+###7. Risks
+**Critical Project Risks**
+- Development Strategy
+    - pre-production prototyping
+    - quality assurance
+    - testing
+- Schedule and Budget
+    - Risks associated with keeping to preset schedule and budget, including failure to develop work breakdown structure; failure to adequately monitor progress on tasks; and blow-outs caused by unexpected problems, beyond the pre-set contingencies
+- Inadequate Specification
+- Fun Factor
+    - There a risk that the user might find the game not as they expected
 
-**8. Assumptions: A list of key assumptions and decisions (if applicable).**
+###8. Assumptions
+- It is assumed that the user can read numbers
+- It is assumed that the user is fully aware of the rules of the game
+- It is assumed that any combination of the plays can result a clear end state (Win or Lose)
 
-**9. Software development process: An indication of the process being followed (if applicable).**
+###9. Software development process: An indication of the process being followed (if applicable).
 
-**10. Other project details (where applicable):** 
+###10. Other project details (where applicable): 
   1. team makeup (resourcing plan): 
        Project Owner		Minh
 	Team Leader		Benedict
