@@ -22,6 +22,8 @@ The estimated cost of the project is broken down into 2 parts; the hiring of emp
 
 Overall, this comes to a total range between **$93,080** and **$154,500**.
 
+Feedback: the cost should be include the duration (7 weeks) and how much you pay for each in the team
+
 ###6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart. 
 
 - Idea prototype within 1 month
@@ -45,6 +47,8 @@ Overall, this comes to a total range between **$93,080** and **$154,500**.
 - Inadequate Specification
 - Fun Factor
     - There a risk that the user might find the game not as they expected
+
+Feedback: What is development strategy???
 
 ###8. Assumptions
 - It is assumed that the user can read numbers
