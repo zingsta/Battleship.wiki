@@ -25,6 +25,7 @@ Overall, this comes to a total range between **$15,980** and **$23,955**, or **$
 ###6. Release plan: The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart. 
 
 - Idea prototype within 1 month
+    - User feedback and revamp for initial development submission within 2 months
 - Alpha version within 4 months
     - Idea revision within 5 months
 - Beta version within 7 months
