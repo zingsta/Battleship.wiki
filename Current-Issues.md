@@ -26,6 +26,7 @@
 
 ##Misc
 * On winning, you can't enter your name to the score board (MAC)
+* Saves High Score but not your name
 
 
 
