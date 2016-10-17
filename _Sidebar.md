@@ -14,5 +14,4 @@
  * [Current Issues](https://github.com/zingsta/Battleship/wiki/Current-Issues)
  * [Extension Ideas](https://github.com/zingsta/Battleship/wiki/Extension-Ideas)
  * [Code Validation Check](https://github.com/zingsta/Battleship/wiki/Code-Validation-Checklist)
-* [Vision Document for D/HD Project](https://github.com/zingsta/Battleship/wiki/Vision-Document)
-* [Unit Test](https://github.com/zingsta/Battleship/wiki/Unit-Test-Design)
+* [Unit Testing](https://github.com/zingsta/Battleship/wiki/Unit-Test-Design)
